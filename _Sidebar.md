@@ -1,1 +1,1 @@
-The XRD Wiki
+The xrd Wiki
